@@ -1,5 +1,8 @@
 # NACSOS: NLP Assisted Classification, Synthesis and Online Screening
 
+> [!NOTE]
+> NACSOS is no longer maintained, and is superseded by [NACSOS Nexus](https://gitlab.pik-potsdam.de/mcc-apsis/nacsos)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4121525.svg)](https://doi.org/10.5281/zenodo.4121525)
 
 Authors: Max Callaghan, Jérôme Hilaire, Finn Müller-Hansen, Yuan Ting Lee
